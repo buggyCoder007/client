@@ -3,6 +3,12 @@ import ReactDOM from 'react-dom/client';
 import './index.css';
 import App from './App';
 import reportWebVitals from './reportWebVitals';
+import setAuthToken from './utils/setAuthToken'; // Import setAuthToken
+
+// Set auth token on initial load
+if (localStorage.token) {
+  setAuthToken(localStorage.token);
+}
 
 const root = ReactDOM.createRoot(document.getElementById('root'));
 root.render(
